@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Idrisalishohan.dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #0b1737;
+      font-family: "DM Sans", sans-serif;
+      color: #fff;
+    }
+    .success-card {
+      width: min(720px, calc(100% - 40px));
+      min-height: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #dfe5ef;
+      border-radius: 10px;
+      background: #0b1737;
+      padding: 50px 24px 44px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, .08);
+      text-align: center;
+    }
+    .success-icon {
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border-radius: 50%;
+      background: #dff7e9;
+      color: #00a84f;
+    }
+    .success-icon svg {
+      width: 38px;
+      height: 38px;
+      stroke-width: 2.8;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 4vw, 2.45rem);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+    }
+    p {
+      max-width: 540px;
+      margin: 0;
+      color: #667085;
+      font-size: 1.18rem;
+      line-height: 1.55;
+    }
+    .back-button {
+      min-width: 170px;
+      min-height: 56px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+      border: 1px solid #dfe5ef;
+      border-radius: 8px;
+      background: #fff;
+      color: #111827;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 5px 10px rgba(15, 23, 42, .06);
+    }
+    .back-button:hover {
+      border-color: #2563eb;
+      color: #2563eb;
+    }
+    .back-button svg {
+      width: 20px;
+      height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="success-card" aria-labelledby="success-title">
+    <div class="success-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12l4 4L19 7"></path>
+      </svg>
+    </div>
+    <h1 id="success-title">Form submitted successfully!</h1>
+    <p>Thank you for reaching out to us.<br>We'll review your submission and get back to you soon.</p>
+    <a class="back-button" href="./index.html#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19 12H5"></path>
+        <path d="M12 19l-7-7 7-7"></path>
+      </svg>
+      Go Back
+    </a>
+  </main>
+</body>
+</html>

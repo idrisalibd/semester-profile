@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Ekramul is a freelance web developer creating thoughtful websites and digital experiences.">
+  <title>Idrisalishohan.dev — Freelance Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./src/input.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@18.3.1",
+        "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react"
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Idrisalishohan.dev home">Idrisalishohan<span>.dev</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+      <div id="main-menu" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <h1>I build <span class="highlight">fast,</span><br><span class="highlight">modern</span> websites</h1>
+        <p class="hero-lede">Hi, I'm Idris Ali Shohan – a front-end developer from Bogura. I turn ideas into responsive websites.</p>
+        <a class="button hero-hire" href="#contact">Hire me</a>
+      </div>
+      <div class="profile-card" role="img" aria-label="Profile placeholder illustration">
+        <div class="profile-silhouette"></div>
+      </div>
+    </section>
+
+
+    <section id="about" class="about-section">
+      <div class="about-layout">
+        <div class="about-copy">
+          <h2>About me</h2>
+          <p>I build websites with <strong>HTML5</strong> and <strong>Tailwind CSS</strong> for small businesses.</p>
+          <h3>Skills</h3>
+          <ul class="skills-list" aria-label="Development skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Tailwind CSS</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+          <div class="learning-journey">
+            <h3>My learning journey</h3>
+            <p>Courses and training I have completed</p>
+            <table>
+              <thead>
+                <tr><th scope="col">Year</th><th scope="col">Course</th><th scope="col">Where</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2024</td><td>HTML &amp; CSS basics</td><td>YouTube (self-study)</td></tr>
+                <tr><td>2025</td><td>Web design with Tailwind CSS</td><td>Online course</td></tr>
+                <tr><td>2026</td><td>Freelancing with AI tools</td><td>Online course</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="about-video-column">
+          <h3>Say hello</h3>
+          <div class="video-placeholder" role="img" aria-label="Intro video placeholder. Add your intro video at assets/media/intro.mp4">
+            <div class="video-poster-content" aria-hidden="true">
+              <span class="video-play"></span>
+              <span class="video-placeholder-copy">Add your intro video: assets/media/intro.mp4</span>
+            </div>
+            <div class="video-controls" aria-hidden="true">
+              <div class="video-control-row">
+                <span class="control-play"></span>
+                <span class="control-time">0:00</span>
+                <span class="control-spacer"></span>
+                <span class="control-volume"></span>
+                <span class="control-fullscreen"></span>
+                <span class="control-more">⋮</span>
+              </div>
+              <div class="video-progress"><span></span></div>
+            </div>
+          </div>
+          <p class="audio-intro">Prefer to listen? Here is the audio version:</p>
+          <audio class="about-audio" controls aria-label="Audio version of my introduction"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="projects-section">
+      <div class="projects-layout">
+        <h2>Projects</h2>
+        <div class="project-grid">
+        <article class="project-card">
+          <div class="project-thumbnail restaurant-preview" role="img" aria-label="Restaurant landing page website preview">
+            <div class="mock-browser">
+              <div class="mock-toolbar"><i></i><i></i><i></i></div>
+              <div class="mock-page">
+                <span class="mock-line mock-line-main"></span><span class="mock-line mock-line-sub"></span>
+                <span class="mock-button"></span><span class="mock-image"></span>
+              </div>
+              <span class="mock-caption">Restaurant Landing</span>
+            </div>
+          </div>
+          <p class="project-type">Restaurant landing page</p>
+          <h3>Spice Garden</h3>
+          <p class="project-description">A one-page website with menu and reservation form.</p>
+          <a class="project-link" href="#contact">Live demo</a>
+        </article>
+        <article class="project-card">
+          <div class="project-thumbnail agency-preview" role="img" aria-label="Agency business website preview">
+            <div class="mock-browser">
+              <div class="mock-toolbar"><i></i><i></i><i></i></div>
+              <div class="mock-page">
+                <span class="mock-line mock-line-main"></span><span class="mock-line mock-line-sub"></span>
+                <span class="mock-button"></span><span class="mock-image"></span>
+              </div>
+              <span class="mock-caption">Agency Website</span>
+            </div>
+          </div>
+          <p class="project-type">Agency business website</p>
+          <h3>BrightPath</h3>
+          <p class="project-description">A five-page website for a digital agency.</p>
+          <a class="project-link" href="#contact">Live demo</a>
+        </article>
+        <article class="project-card">
+          <div class="project-thumbnail ecommerce-preview" role="img" aria-label="E-commerce product page preview">
+            <div class="mock-browser">
+              <div class="mock-toolbar"><i></i><i></i><i></i></div>
+              <div class="mock-page">
+                <span class="mock-line mock-line-main"></span><span class="mock-line mock-line-sub"></span>
+                <span class="mock-button"></span><span class="mock-image"></span>
+              </div>
+              <span class="mock-caption">E-commerce UI</span>
+            </div>
+          </div>
+          <p class="project-type">E-commerce product page</p>
+          <h3>ShopEasy</h3>
+          <p class="project-description">A product listing page built from a design mockup.</p>
+          <a class="project-link" href="#contact">Live demo</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="pricing-container">
+        <header class="pricing-header">
+          <h2>Services &amp; pricing</h2>
+          <p>Fixed prices. Clear deliverables. No surprises.</p>
+        </header>
+        <div class="pricing-grid">
+          <article class="service-card">
+            <h3>Basic</h3>
+            <p class="service-description">A simple one-page website.</p>
+            <p class="service-price"><strong>$50</strong><span>/ project</span></p>
+            <p class="delivery-time">Delivery in 3 days</p>
+            <ul class="service-features">
+              <li><span aria-hidden="true">✓</span>1 landing page</li>
+              <li><span aria-hidden="true">✓</span>Responsive design</li>
+              <li><span aria-hidden="true">✓</span>Contact form</li>
+              <li><span aria-hidden="true">✓</span>1 revision</li>
+            </ul>
+            <a class="service-button" href="#contact">Choose Basic</a>
+          </article>
+          <article class="service-card featured-service">
+            <span class="service-badge">MOST POPULAR</span>
+            <h3>Standard</h3>
+            <p class="service-description">A complete business website.</p>
+            <p class="service-price"><strong>$120</strong><span>/ project</span></p>
+            <p class="delivery-time">Delivery in 5 days</p>
+            <ul class="service-features">
+              <li><span aria-hidden="true">✓</span>Up to 5 pages</li>
+              <li><span aria-hidden="true">✓</span>Responsive design</li>
+              <li><span aria-hidden="true">✓</span>Contact form + animations</li>
+              <li><span aria-hidden="true">✓</span>GitHub repo + deploy</li>
+              <li><span aria-hidden="true">✓</span>3 revisions</li>
+            </ul>
+            <a class="service-button" href="#contact">Choose Standard</a>
+          </article>
+          <article class="service-card premium-service">
+            <h3>Premium</h3>
+            <p class="service-description">Custom design and extra polish.</p>
+            <p class="service-price"><strong>$250</strong><span>/ project</span></p>
+            <p class="delivery-time">Delivery in 10 days</p>
+            <ul class="service-features">
+              <li><span aria-hidden="true">✓</span>Up to 10 pages</li>
+              <li><span aria-hidden="true">✓</span>Custom UI design</li>
+              <li><span aria-hidden="true">✓</span>Advanced animations + SEO</li>
+              <li><span aria-hidden="true">✓</span>Custom domain setup</li>
+              <li><span aria-hidden="true">✓</span>Unlimited revisions (14 days)</li>
+            </ul>
+            <a class="service-button" href="#contact">Choose Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="client-testimonials" aria-labelledby="testimonials-title">
+      <div class="testimonials-container">
+        <h2 id="testimonials-title">What clients say</h2>
+        <div class="testimonial-cards">
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Idris Ali Shohan delivered our restaurant site two days early. Mobile view is perfect!"</blockquote>
+            <div class="testimonial-author">
+              <strong>Karim Uddin</strong>
+              <span>Owner, Spice Garden</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Clear communication and clean code. Our page speed score jumped to 98."</blockquote>
+            <div class="testimonial-author">
+              <strong>Sarah Lee</strong>
+              <span>Marketing Lead, BrightPath</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Idris Ali Shohan turned our AI mockup into a real website better than we imagined."</blockquote>
+            <div class="testimonial-author">
+              <strong>Tanvir Hossain</strong>
+              <span>Founder, ShopEasy</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="faq-container">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary><span>What do you need from me to start?</span><span class="faq-toggle" data-icon="plus"></span></summary>
+            <p>To get started, share your goals, preferred style, page content, and any examples you like. I’ll guide you through the rest.</p>
+          </details>
+          <details>
+            <summary><span>Do I get the source code?</span><span class="faq-toggle" data-icon="plus"></span></summary>
+            <p>Yes. The completed project source code is included and will be handed over when the project is complete.</p>
+          </details>
+          <details>
+            <summary><span>Where will my website be hosted?</span><span class="faq-toggle" data-icon="plus"></span></summary>
+            <p>Your website can be deployed to a hosting provider that fits your project. I can help you choose and set it up.</p>
+          </details>
+          <details>
+            <summary><span>How do payments work?</span><span class="faq-toggle" data-icon="plus"></span></summary>
+            <p>Payment is agreed before work begins. I’ll confirm the amount, schedule, and delivery milestones with you up front.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <header class="contact-heading">
+          <p class="eyebrow">LET'S WORK TOGETHER</p>
+          <h2>Tell me about your project</h2>
+          <p>Share a few details and I’ll get back to you about the next steps.</p>
+        </header>
+        <div class="contact-grid">
+          <form id="project-inquiry" class="contact-form">
+            <input type="hidden" name="access_key" value="173503e6-b8f3-4b3b-bcb0-2571337443c1">
+            <input type="hidden" name="subject" value="New project inquiry from website">
+            <input type="hidden" name="from_name" value="Idrisalishohan.dev Website">
+            <h3>About you</h3>
+            <div class="contact-fields">
+              <label>
+                Full name
+                <input type="text" name="fullName" autocomplete="name" placeholder="Your full name" required>
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="mobile" autocomplete="tel" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" minlength="11" maxlength="11" inputmode="numeric" required>
+                <small id="phone-feedback" class="phone-feedback" aria-live="polite"></small>
+              </label>
+              <label>
+                <span>Current website <span class="optional-label">(optional)</span></span>
+                <input type="url" name="website" autocomplete="url" placeholder="https://example.com">
+              </label>
+            </div>
+
+            <h3 class="project-heading">Your project</h3>
+            <div class="project-fields">
+              <label class="service-field">
+                Service
+                <select id="service-select" name="service" required>
+                  <option value="" data-price="" selected disabled>-- Choose a service --</option>
+                  <option value="Restaurant website" data-price="$120">Restaurant website</option>
+                  <option value="Hotel management website" data-price="$250">Hotel management website</option>
+                  <option value="Landing page" data-price="$50">Landing page</option>
+                </select>
+              </label>
+              <label>
+                Deadline
+                <input type="date" name="deadline">
+              </label>
+              <label>
+                Industry
+                <select name="industry" required>
+                  <option value="" selected disabled>-- Choose an industry --</option>
+                  <option value="Restaurant">Restaurant</option>
+                  <option value="Education">Education</option>
+                  <option value="E-commerce">E-commerce</option>
+                  <option value="Real estate">Real estate</option>
+                </select>
+              </label>
+              <label>
+                Budget (USD)
+                <input type="number" name="budget" min="0" step="1" placeholder="e.g. 120">
+              </label>
+            </div>
+
+            <div class="urgency-field">
+              <label for="urgency">How urgent is it?</label>
+              <input id="urgency" type="range" name="urgency" min="1" max="10" value="5">
+              <div class="range-labels"><span>Flexible</span><span>Very urgent</span></div>
+            </div>
+
+            <fieldset class="package-field">
+              <legend>Package *</legend>
+              <label><input type="radio" name="package" value="Basic" required><span>Basic</span></label>
+              <label><input type="radio" name="package" value="Standard"><span>Standard</span></label>
+              <label><input type="radio" name="package" value="Premium"><span>Premium</span></label>
+            </fieldset>
+
+            <label class="details-field">
+              <span>Project details *</span>
+              <textarea name="details" required></textarea>
+            </label>
+
+            <label class="consent-field">
+              <input type="checkbox" name="consent" required>
+              <span>I agree to be contacted *</span>
+            </label>
+            <p id="service-price" class="service-price-note" aria-live="polite"></p>
+            <button type="submit" class="contact-submit">Send request</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">Submitting opens your email app to send the inquiry.</p>
+          </form>
+          <aside class="location-card">
+            <div class="location-copy">
+              <p class="eyebrow">LOCATION</p>
+              <h3>Bogura, Rajshahi</h3>
+              <p>Bangladesh</p>
+            </div>
+            <iframe
+              class="location-map"
+              title="Map showing Bogura, Rajshahi, Bangladesh"
+              src="https://maps.google.com/maps?q=Bogura%2C%20Rajshahi%2C%20Bangladesh&z=12&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+            <a class="map-link" href="https://maps.google.com/?q=Bogura%2C%20Rajshahi%2C%20Bangladesh" target="_blank" rel="noopener noreferrer">Open in Google Maps <span data-icon="arrow-up"></span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
+      <a class="brand" href="#home">Idrisalishohan<span>.dev</span></a>
+      <p>Thoughtful websites for good people. <span>© 2026 Idris Ali Shohan</span></p>
+      <div class="social-links"><a href="mailto:hello@ekramul.dev" aria-label="Email"><span data-icon="mail"></span></a><a href="#home" aria-label="GitHub"><span data-icon="github"></span></a><a href="#home" aria-label="LinkedIn"><span data-icon="linkedin"></span></a></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainMenu = document.querySelector('#main-menu');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      mainMenu.classList.toggle('is-open', !isOpen);
+    });
+    mainMenu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      menuToggle.setAttribute('aria-expanded', 'false');
+      mainMenu.classList.remove('is-open');
+    }));
+
+    const inquiryForm = document.querySelector('#project-inquiry');
+    const serviceSelect = document.querySelector('#service-select');
+    const servicePrice = document.querySelector('#service-price');
+    const formStatus = document.querySelector('#form-status');
+    const mobileInput = document.querySelector('[name="mobile"]');
+    const phoneFeedback = document.querySelector('#phone-feedback');
+
+    mobileInput.addEventListener('input', () => {
+      mobileInput.value = mobileInput.value.replace(/[^0-9]/g, '').slice(0, 11);
+      const length = mobileInput.value.length;
+
+      if (length === 0) {
+        phoneFeedback.textContent = '';
+        phoneFeedback.classList.remove('is-valid');
+        mobileInput.setCustomValidity('');
+      } else if (length < 11) {
+        phoneFeedback.textContent = `Phone number is ${11 - length} digit${11 - length === 1 ? '' : 's'} short.`;
+        phoneFeedback.classList.remove('is-valid');
+        mobileInput.setCustomValidity(`Phone number is ${11 - length} digit${11 - length === 1 ? '' : 's'} short.`);
+      } else if (!/^01[0-9]{9}$/.test(mobileInput.value)) {
+        phoneFeedback.textContent = 'Phone number must start with 01.';
+        phoneFeedback.classList.remove('is-valid');
+        mobileInput.setCustomValidity('Phone number must start with 01.');
+      } else {
+        phoneFeedback.textContent = 'Phone number is complete.';
+        phoneFeedback.classList.add('is-valid');
+        mobileInput.setCustomValidity('');
+      }
+    });
+
+    serviceSelect.addEventListener('change', () => {
+      const selectedOption = serviceSelect.selectedOptions[0];
+      servicePrice.textContent = `Project price: ${selectedOption.dataset.price}`;
+    });
+
+    inquiryForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!inquiryForm.reportValidity()) {
+        formStatus.textContent = 'Please complete all required fields.';
+        return;
+      }
+
+      const fields = new FormData(inquiryForm);
+      const selectedOption = serviceSelect.selectedOptions[0];
+      if (!selectedOption) {
+        formStatus.textContent = 'Please select a service.';
+        return;
+      }
+      fields.set('service', `${fields.get('service')} (${selectedOption.dataset.price})`);
+      fields.set('urgency', `${fields.get('urgency')}/10`);
+
+      const submitButton = inquiryForm.querySelector('.contact-submit');
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+      formStatus.textContent = 'Sending your inquiry...';
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: fields
+      })
+        .then(async (response) => {
+          const result = await response.json();
+          if (!response.ok || !result.success) {
+            throw new Error(result.message || 'Unable to send inquiry.');
+          }
+
+          inquiryForm.reset();
+          window.setTimeout(() => {
+            window.location.href = './thank-you.html';
+          }, 300);
+        })
+        .catch((error) => {
+          formStatus.textContent = error.message || 'Unable to send inquiry. Please try again.';
+        })
+        .finally(() => {
+          submitButton.disabled = false;
+          submitButton.textContent = 'Send request';
+        });
+    });
+  </script>
+  <script type="module">
+    import React from 'react';
+    import { createRoot } from 'react-dom/client';
+    import { FiArrowRight, FiArrowUpRight, FiArrowDown, FiCheck, FiCode, FiLayers, FiLayout, FiMail, FiPlus, FiShoppingBag, FiGithub, FiLinkedin } from 'https://esm.sh/react-icons@5.5.0/fi?external=react';
+
+    const icons = {
+      arrow: FiArrowRight, 'arrow-up': FiArrowUpRight, 'arrow-down': FiArrowDown,
+      check: FiCheck, code: FiCode, layers: FiLayers, layout: FiLayout, mail: FiMail,
+      plus: FiPlus, shopping: FiShoppingBag, github: FiGithub, linkedin: FiLinkedin
+    };
+    document.querySelectorAll('[data-icon]').forEach((node) => {
+      const Icon = icons[node.dataset.icon];
+      if (Icon) createRoot(node).render(React.createElement(Icon, { 'aria-hidden': true }));
+    });
+  </script>
+</body>
+</html>
